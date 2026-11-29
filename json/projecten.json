@@ -1,0 +1,45 @@
+[
+  {
+    "titel": "Mijn zelfgebouwde pc",
+    "samenvatting": "Een pc die ik zelf samenstelde voor gaming, videobewerking en 3D-modellering.",
+    "afbeelding": "images/computer.png",
+    "alt": "Mijn zelfgebouwde pc met paarse verlichting naast mijn monitor",
+    "link": "project-pc.html"
+  },
+   {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project1.jpg",
+    "alt": "",
+    "link": "project.html"
+  },
+   {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project1.jpg",
+    "alt": "",
+    "link": "project.html"
+  },
+   {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project1.jpg",
+    "alt": "",
+    "link": "project.html"
+  },
+   {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project1.jpg",
+    "alt": "",
+    "link": "project.html"
+  },
+   {
+    "titel": "Project 2",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "images/project1.jpg",
+    "alt": "",
+    "link": "project.html"
+  }
+  
+]
