@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="nl-BE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>oefening-02</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="JS/apparaten.js"></script>
+  </head>
+  <body>
+    <main class="mx-auto max-w-2xl p-6">
+      <h1 class="text-2xl font-bold">Mijn thuislab</h1>
+      <p id="melding" role="status" class="mt-4 text-gray-700">Even geduld…</p>
+      <div id="lijst" class="mt-4 space-y-3"></div>
+    </main>
+    <template id="sjabloon">
+      <article class="rounded-lg border border-gray-300 p-4">
+        <h2 class="text-lg font-bold" data-veld="naam"></h2>
+        <p class="text-sm text-gray-700">
+          Type: <span data-veld="type"></span> · IPadres:
+          <span data-veld="ip"></span>
+        </p>
+        <p class="mt-2" data-veld="beschrijving"></p>
+      </article>
+    </template>
+  </body>
+</html>
