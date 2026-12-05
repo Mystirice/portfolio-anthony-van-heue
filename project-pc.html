@@ -5,81 +5,46 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Project: Anthony Van</title>
-  <meta
-    name="description"
+  <meta name="description"
     content="Bekijk de projecten van Anthony Van Heue in detail, student aan hogeschool AP Antwerpen in de opleiding Systeem- en Netwerkbeheer">
-    <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
-    <link rel="stylesheet" href="CSS/style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-      crossorigin=""
-    />
-    <script
-      defer
-      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-      crossorigin=""
-    ></script>
-    <script defer src="js/kaart.js"></script>
+  <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
+  <link rel="stylesheet" href="CSS/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="icon" type="image/png" href="images/AI_LOGO.png" />
 </head>
 
 <body class="bg-gray-900">
-   <header class="mb-6">
-      <label
-          for="menu-knop"
-          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 text-white md:hidden"
-        >
-          <p class="text-white font-bold">☰ Menu</p>
-      </label>
-      <nav
-        class="mx-auto flex flex-wrap w-full max-w-7xl items-center justify-between border-b border-gray-400 px-4 py-2"
-      >
-        <a href="index.html" class="mr-auto w-20 rounded-lg">
-          <img
-            src="images/AI_LOGO.png"
-            width="120"
-            alt="Logo van Anthony Van Heue"
-          />
-        </a>
-        <input type="checkbox" id="menu-knop" class="peer sr-only" />
+  <header
+    class="mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between border-b border-gray-400 px-4 py-2">
+    <a href="index.html" class="w-20">
+      <img src="images/AI_LOGO.png" alt="Logo van Anthony Van Heue" />
+    </a>
 
-        <label
-          for="menu-knop"
-          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 text-white md:hidden"
-        >
-          <p class="text-white font-bold">☰ Menu</p>
-        </label>
+    <input type="checkbox" id="menu-knop" class="peer sr-only" />
 
-        <ul
-          class="hidden w-full flex-col gap-2 font-bold text-white peer-checked:flex md:flex md:w-auto md:flex-row"
-        >
-          <li>
-            <a
-              href="index.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Home</a
-            >
-          </li>
-          <li>
-            <a
-              href="portfolio.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Portfolio</a
-            >
-          </li>
-          <li>
-            <a
-              href="contact.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Contact</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+    <label for="menu-knop"
+      class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
+      ☰ Menu
+    </label>
+
+    <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+      <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
+        <li>
+          <a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Home</a>
+        </li>
+        <li>
+          <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Portfolio</a>
+        </li>
+        <li>
+          <a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
   <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 px-2 md:flex-row">
     <main class="flex w-full flex-col md:w-3/4">
@@ -90,7 +55,7 @@
             <p>Voor digitale kunst, 3d bewerkingen, progammeren en gaming</p>
           </div>
           <article class="p-3">
-             <img src="images/computer.png" alt="Afbeelding van project 1" class="rounded-lg w-full " />
+            <img src="images/computer.png" alt="Afbeelding van project 1" class="rounded-lg w-full " />
           </article>
 
           <article class="p-3">
@@ -98,49 +63,47 @@
               Waarom ik deze pc wilde
             </h2>
             <p class="mt-2">
-              Ik bouwde deze rig om een krachtige setup te hebben voor alles wat ik graag doe: Digitaal tekenen, videobewerken, 3d-modelleren en progammeren. Zo kon ik mijn prestaties maximaal benutten, en had ik genoeg opslag voor toekomstige projecten.
+              Ik bouwde deze rig om een krachtige setup te hebben voor alles wat ik graag doe: Digitaal tekenen,
+              videobewerken, 3d-modelleren en progammeren. Zo kon ik mijn prestaties maximaal benutten, en had ik genoeg
+              opslag voor toekomstige projecten.
             </p>
-              <h2>
-                <h2 class="mt-2 text-2xl font-bold text-sky-500 text-2xl">
+            <h2>
+              <h2 class="mt-2 text-2xl font-bold text-sky-500 text-2xl">
                 Mijn upgrades
               </h2>
               <p class="mt-2">
-                Later heb ik de Radeon RX 7800 XT vervangen door een RX 9070 XT, om meer vereisende games op hogere kwaliteit te kunnen spelen, maar ook voor videobewerking en 3d moddeling is een sterkere grafische kaart handig. Uiteindelijk ben ik dan ook overgeschakelt van een hyte y60 case naar een Lian Li Lancool INF.
+                Later heb ik de Radeon RX 7800 XT vervangen door een RX 9070 XT, om meer vereisende games op hogere
+                kwaliteit te kunnen spelen, maar ook voor videobewerking en 3d moddeling is een sterkere grafische kaart
+                handig. Uiteindelijk ben ik dan ook overgeschakelt van een hyte y60 case naar een Lian Li Lancool INF.
           </article>
         </section>
       </div>
     </main>
-    <aside class="w-full rounded-lg border border-gray-200 bg-gray-100 p-3 md:w-1/4">
-      <h1 class="text-4xl font-bold text-sky-500">Specificaties</h2>
-      <div class="mt-3">
-        <ul class="space-y-3 font-bold">
-          <li class="flex items-center gap-1">
-            <img src="images/Cyaan GPU met twee ventilatoren-2 (1).png" alt="icoon GPU" class="h-12 w-12">
-            GPU: RX 9070 XT 16GB
-          </li>
-          <li class="flex items-center gap-1">
-            <img src="images/Cyaan microchip-icoon met pinnen-10 (1).png" alt="icoon CPU" class="h-12 w-12">
-            CPU: Ryzen 7 7700X 8 core
-          </li>
-          <li class="flex items-center gap-1">
-            <img src="images/Cyaan pictogram van een computervoeding-4 (1).png" alt="icoon PSU" class="h-12 w-12">
-            PSU: Sharkoon Rebel p20 1000 watt
-          </li>
-          <li class="flex items-center gap-1">
-            <img src="images/Cyaan NVMe SSD-opslagpictogram-5 (1).png" alt="icoon Opslag" class="h-12 w-12">
-            Opslag: 2TB nvme, 1TB nvme, 2TB HDD en 500 GB SSD
-          </li>
-          <li class="flex items-center gap-1">
-            <img src="images/Vierkant cyaanblauw pc-ventilatorpictogram-12 (1).png" alt="icoon Koeling" class="h-12 w-12">
-            Koeling: 5 120mm fans, 1 140mm fan, 2x 180mm fans
-          </li>
-          <li class="flex items-center gap-1">
-            <img src="images/Cyaan pictogram van een pc-tower-7 (1).png" alt="icoon case" class="h-12 w-12">
-            Case: Lian Li Lancool INF
-          </li>
-        </ul>
-      </div>
-      
+    <aside class="w-full rounded-lg border border-gray-200 bg-gray-100 px-3 p-2 md:w-1/4">
+      <img src="images/selfie.png" alt="selfie anthony" class="mb-2 h-60 w-60 rounded-full object-cover mx-auto mt-5" />
+      <p class="mt-2 px-2 py-2"></p>
+      <ul class="mt-2 space-y-2 flex flex-col ">
+        <li>
+          <a
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            E-mail: <br />
+            vanheue.anthony@gmail.com
+          </a>
+        </li>
+        <li>
+          <a href="tel:+32488438777"
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            gsm: <br />
+            0488 43 87 77
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Mystirice"
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            Mijn GitHub
+          </a>
+        </li>
+      </ul>
     </aside>
   </div>
 

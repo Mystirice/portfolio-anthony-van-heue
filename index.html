@@ -1,170 +1,124 @@
 <!doctype html>
 <html lang="nl-BE">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home: Anthony Van</title>
-    <meta
-      name="description"
-      content="Bekijk de homepage van Anthony Van Heue, student aan hogeschool AP Antwerpen in de opleiding Systeem- en Netwerkbeheer"
-    />
 
-    <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
-    <link rel="stylesheet" href="CSS/style.css" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-      crossorigin=""
-    />
-    <script
-      defer
-      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-      crossorigin=""
-    ></script>
-    <script defer src="js/kaart.js"></script>
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home: Anthony Van</title>
+  <meta name="description"
+    content="Bekijk de homepage van Anthony Van Heue, student aan hogeschool AP Antwerpen in de opleiding Systeem- en Netwerkbeheer" />
 
-  <body class="bg-gray-900">
-    <header class="mb-6">
-      <label
-          for="menu-knop"
-          class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 text-white md:hidden"
-        >
-          <p class="text-white font-bold">☰ Menu</p>
-      </label>
-      <nav
-        class="mx-auto flex flex-wrap w-full max-w-7xl items-center justify-between border-b border-gray-400 px-4 py-2"
-      >
-        <a href="index.html" class="mr-auto w-20 rounded-lg">
-          <img
-            src="images/AI_LOGO.png"
-            width="120"
-            alt="Logo van Anthony Van Heue"
-          />
-        </a>
-        <input type="checkbox" id="menu-knop" class="peer sr-only" />
-        <ul
-          class="hidden w-full flex-col gap-2 font-bold text-white peer-checked:flex md:flex md:w-auto md:flex-row"
-        >
-          <li>
-            <a
-              href="index.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Home</a
-            >
-          </li>
-          <li>
-            <a
-              href="portfolio.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Portfolio</a
-            >
-          </li>
-          <li>
-            <a
-              href="contact.html"
-              class="block rounded-lg px-3 py-2 text-white hover:bg-gray-700 hover:text-sky-400"
-              >Contact</a
-            >
-          </li>
+  <!-- <link rel="stylesheet" href="CSS/tailwind.css" /> -->
+  <link rel="stylesheet" href="CSS/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <link rel="icon" type="image/png" href="images/AI_LOGO.png" />
+</head>
+
+<body class="bg-gray-900">
+  <header
+    class="mx-auto mb-6 flex w-full max-w-7xl flex-wrap items-center justify-between border-b border-gray-400 px-4 py-2">
+    <a href="index.html" class="w-20">
+      <img src="images/AI_LOGO.png" alt="Logo van Anthony Van Heue" />
+    </a>
+
+    <input type="checkbox" id="menu-knop" class="peer sr-only" />
+
+    <label for="menu-knop"
+      class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 font-bold text-white md:hidden">
+      ☰ Menu
+    </label>
+
+    <nav aria-label="Hoofdmenu" class="hidden w-full peer-checked:block md:block md:w-auto">
+      <ul class="flex flex-col gap-2 font-bold text-white md:flex-row">
+        <li>
+          <a href="index.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Home</a>
+        </li>
+        <li>
+          <a href="portfolio.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Portfolio</a>
+        </li>
+        <li>
+          <a href="contact.html" class="block rounded-lg px-3 py-2 hover:bg-gray-700 hover:text-sky-400">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 px-2 md:flex-row">
+    <main class="flex w-full flex-col md:w-3/4">
+      <section class="grid gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4">
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-sky-500">Anthony Van Heue</h1>
+          <p class="mt-4">
+            Als student Systeem- en Netwerkbeheer aan
+            <a href="https://www.ap.be" target="_blank" rel="noopener noreferrer"
+              class="text-blue-700 underline hover:text-sky-400">
+              AP Hogeschool Antwerpen
+            </a>
+            werk ik aan praktijkopdrachten rond Linux, windows en
+            computernetwerken.
+          </p>
+        </div>
+        <div class="flex flex-col border-b border-gray-400"></div>
+        <h2 class="text-2xl font-bold text-sky-500">IT-vaardigheden</h2>
+        <ul class="list-disc pl-4">
+          <li>Netwerken: IPv4- en IPv6-adressen uitgewerkt</li>
+          <li>Hardware: pc's samenstellen</li>
+          <li>Linux: Werking met tuxhub, Debian en LVM</li>
+          <li>Windows: Kan een servers opstellen op VM's en clients toevoegen</li>
         </ul>
-      </nav>
-    </header>
+        <h2 class="text-2xl font-bold text-sky-500">Ervaringen</h2>
+        <ul class="list-disc pl-3">
+          <li>Jobstudent Colruyt Temse: voor 4 jaar</li>
 
-    <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 px-2 md:flex-row">
-      <main class="flex w-full flex-col md:w-3/4">
-        <section
-          class="grid gap-4 rounded-lg border border-gray-200 bg-gray-100 p-4"
-        >
-          <div class="flex flex-col">
-            <h1 class="text-4xl font-bold text-sky-500">Anthony Van Heue</h1>
-            <p class="mt-4">
-              Als student Systeem- en Netwerkbeheer aan
-              <a
-                href="https://www.ap.be"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="text-blue-700 underline hover:text-sky-400"
-              >
-                AP Hogeschool Antwerpen
-              </a>
-              werk ik aan praktijkopdrachten rond Linux, windows en
-              computernetwerken.
-            </p>
-          </div>
-          <div class="flex flex-col border-b border-gray-400"></div>
-          <h2 class="text-2xl font-bold text-sky-500">IT-vaardigheden</h2>
-          <ul class="list-disc pl-4">
-            <li>Netwerken: IPv4- en IPv6-adressen uitgewerkt</li>
-            <li>Hardware: pc's samenstellen</li>
-            <li>Linux: Werking met tuxhub, Debian en LVM</li>
-            <li>Windows: Kan een servers opstellen op VM's en clients toevoegen</li>
-          </ul>
-          <h2 class="text-2xl font-bold text-sky-500">Ervaringen</h2>
-          <ul class="list-disc pl-3">
-            <li>Jobstudent Colruyt Temse: voor 4 jaar</li>
+          <li>Photoshop: weet mijn weg rond PS</li>
 
-            <li>Photoshop: weet mijn weg rond PS</li>
-
-            <li>Blender: kan zelfstandig 3D modellen maken</li>
-          </ul>
-          <section class="py-4">
-            <h2>
-              <a
-                class="mt-4 inline-block rounded-lg bg-sky-600 px-4 py-2 font-bold text-white hover:bg-sky-300 text-xl font-bold text-gray-500"
-                href="portfolio.html"
-                >Projecten</a
-              >
-            </h2>
-          </section>
+          <li>Blender: kan zelfstandig 3D modellen maken</li>
+        </ul>
+        <section class="py-4">
+          <h2>
+            <a class="mt-4 inline-block rounded-lg bg-sky-600 px-4 py-2 font-bold text-white hover:bg-sky-300 text-xl font-bold text-gray-500"
+              href="portfolio.html">Projecten</a>
+          </h2>
         </section>
-      </main>
-      <aside
-        class="w-full rounded-lg border border-gray-200 bg-gray-100 px-3 p-2 md:w-1/4"
-      >
-        <img
-          src="images/selfie.png"
-          alt="selfie anthony"
-          class="mb-2 h-50 w-50 rounded-full object-cover mx-auto mt-5"
-        />
-        <p class="mt-2 px-2 py-2"></p>
-        <ul class="mt-2 space-y-2 flex flex-col">
-          <li>
-            <a
-              href="tel:+32488438777"
-              class="inline-block rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500"
-            >
-              gsm: <br />
-              0488 43 87 77
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://github.com/Mystirice"
-              class="inline-block rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500"
-            >
-              Mijn GitHub
-            </a>
-          </li>
-          <li>
-            <a class="inline-block rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
-              E-mail: <br /> 
-              vanheue.anthony@gmail.com
-            </a>
-          </li>
-        </ul>
-      </aside>
-    </div>
-
-    <footer class="px-2 py-3 mx-auto w-full max-w-7xl">
-      <section
-        class="rounded-lg border border-gray-200 bg-gray-100 p-2 py-3 text-center"
-      >
-        &copy; 2026 Anthony Van Heue
       </section>
-    </footer>
-  </body>
+    </main>
+    <aside class="w-full rounded-lg border border-gray-200 bg-gray-100 px-3 p-2 md:w-1/4">
+      <img src="images/selfie.png" alt="selfie anthony" class="mb-2 h-60 w-60 rounded-full object-cover mx-auto mt-5" />
+      <p class="mt-2 px-2 py-2"></p>
+      <ul class="mt-2 space-y-2 flex flex-col ">
+        <li>
+          <a
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            E-mail: <br />
+            vanheue.anthony@gmail.com
+          </a>
+        </li>
+        <li>
+          <a href="tel:+32488438777"
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            gsm: <br />
+            0488 43 87 77
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Mystirice"
+            class="block w-full rounded-lg bg-sky-600 px-3 py-2 font-bold text-white hover:bg-sky-300 text-l font-bold text-gray-500">
+            Mijn GitHub
+          </a>
+        </li>
+      </ul>
+    </aside>
+  </div>
+
+  <footer class="px-2 py-3 mx-auto w-full max-w-7xl">
+    <section class="rounded-lg border border-gray-200 bg-gray-100 p-2 py-3 text-center">
+      &copy; 2026 Anthony Van Heue
+    </section>
+  </footer>
+</body>
+
 </html>
